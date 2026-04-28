@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1400px;
+    display: flex;
+    margin: 0 auto;
+    ;
+}
+
+a {
+    color: azure;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+/* --------------------------header------------------- */
+.header-wrap {
+    background-color: black;
+    color: azure;
+    width: 1400px;
+    height: 100px;
+    display: flex;
+    position: relative;
+    border: 1px solid rgb(54, 54, 54);
+}
+
+.header-logo {
+    h1 {
+        margin-top: 30px;
+        margin-left: 50px;
+        margin-right: 100px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+    }
+}
+
+.header-links {
+    .header-li1 {
+        position: absolute;
+        top: 40px;
+        left: 400px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        a{
+            color: blueviolet;
+        }
+    }
+
+    .header-li2 {
+        position: absolute;
+        top: 40px;
+        left: 600px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .header-li3 {
+        position: absolute;
+        top: 40px;
+        left: 800px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .header-li4 {
+        position: absolute;
+        top: 40px;
+        left: 1000px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+}
+
+
+
+
+/* ---------------------------sec1-------------------- */
+.sec1-wrap {
+    background-color: rgb(0, 0, 0);
+    width: 1400px;
+    height: 700px;
+    color: azure;
+    justify-content: center;
+    position: relative;
+
+    h1 {
+        margin-top: 10px;
+        margin-left: 480px;
+    }
+
+
+    /* Додавання книг */
+    ::placeholder{
+        color: rgb(185, 185, 185);
+    }
+    .sec1-box1 {
+        width: 1200px;
+        height: 120px;
+        background-color: rgb(24, 23, 23);
+        border: 0.5px solid rgb(54, 54, 54);
+        margin-top: 10px;
+        margin-left: 40px;
+        position: relative;
+
+        h3 {
+            margin-top: 5px;
+            margin-left: 5px;
+            font-family: "Open Sans", sans-serif;
+            font-weight: 500;
+            font-style: medium;
+        }
+        .sec1-h41{
+            margin-top: 5px;
+            margin-left: 10px;
+            font-family: "Open Sans", sans-serif;
+            font-weight: 500;
+            font-style: medium;
+        }
+        .sec1-ph1{
+            margin-top: 10px;
+            margin-left: 10px;
+            width: 250px;
+            height: 40px;
+            justify-content: center;
+            padding: 10px;
+            text-align:justify;
+            background-color: rgb(24, 23, 23);
+            color: azure;
+            border: 0.5px solid rgb(54, 54, 54);
+        }
+        .sec1-h42{
+            position: absolute;
+            top: 37px;
+            left: 280px;
+            font-family: "Open Sans", sans-serif;
+            font-weight: 500;
+            font-style: medium;
+        }
+        .sec1-ph2{
+            margin-top: 10px;
+            margin-left: 10px;
+            width: 250px;
+            height: 40px;
+            justify-content: center;
+            padding: 10px;
+            text-align:justify;
+            background-color: rgb(24, 23, 23);
+            color: azure;
+            border: 0.5px solid rgb(54, 54, 54);
+        }
+        .sec1-h43{
+            position: absolute;
+            top: 37px;
+            left: 540px;
+            font-family: "Open Sans", sans-serif;
+            font-weight: 500;
+            font-style: medium;
+        }
+        .sec1-ph3{
+            margin-top: 10px;
+            margin-left: 10px;
+            width: 250px;
+            height: 40px;
+            justify-content: center;
+            padding: 10px;
+            text-align:justify;
+            background-color: rgb(24, 23, 23);
+            color: azure;
+            border: 0.5px solid rgb(54, 54, 54);
+        }
+        .sec1-h44{
+            position: absolute;
+            top: 37px;
+            left: 805px;
+            font-family: "Open Sans", sans-serif;
+            font-weight: 500;
+            font-style: medium;
+        }
+        .sec1-ph4{
+            margin-top: 10px;
+            margin-left: 10px;
+            width: 250px;
+            height: 40px;
+            justify-content: center;
+            padding: 10px;
+            text-align:justify;
+            background-color: rgb(24, 23, 23);
+            color: azure;
+            border: 0.5px solid rgb(54, 54, 54);
+        }
+        button{
+            width: 120px;
+            height: 40px;
+            margin-left: 5px;
+            color: azure;
+            background-color: blueviolet;
+            border: none;
+            cursor: pointer;
+        }
+    }
+}
+
+
+/* Список книг */
+.sec1-nb{
+    h1{
+    position: absolute;
+    top:200px;
+    left: -450px;
+    }
+}
+.book-item{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(24, 23, 23);
+    border: 0.5px solid rgb(54, 54, 54);
+    padding: 15px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 90px;
+    margin-left: 30px;
+}
+
+#booksList{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.deleteBook{
+    background-color: red;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.editBook{
+    background-color: chartreuse;
+    color: black;
+    border: none;
+    margin-top: 10px;
+}

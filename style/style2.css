@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1400px;
+    display: flex;
+    margin: 0 auto;
+    ;
+}
+
+a {
+    color: azure;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+/* --------------------------header------------------- */
+.header-wrap {
+    background-color: black;
+    color: azure;
+    width: 1400px;
+    height: 100px;
+    display: flex;
+    position: relative;
+    border: 1px solid rgb(54, 54, 54);
+}
+
+.header-logo {
+    h1 {
+        margin-top: 30px;
+        margin-left: 50px;
+        margin-right: 100px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+    }
+}
+
+.header-links {
+    .header-li1 {
+        position: absolute;
+        top: 40px;
+        left: 400px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .header-li2 {
+        position: absolute;
+        top: 40px;
+        left: 600px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .header-li3 {
+        position: absolute;
+        top: 40px;
+        left: 800px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+
+        a {
+            color: blueviolet;
+        }
+    }
+
+    .header-li4 {
+        position: absolute;
+        top: 40px;
+        left: 1000px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+}
+
+
+/* ---------------------sec1----------------------- */
+ .sec1-wrap {
+    background-color: rgb(0, 0, 0);
+    width: 1400px;
+    height: 700px;
+    color: azure;
+    justify-content: center;
+    position: relative;
+}
+
+.sec1-text {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    text-align: center;
+} 
+
+.sec1-formBox {
+    margin-top: 40px;
+    margin-left: 100px;
+    display: flex;
+    width: 1200px;
+    height: 100px;
+    background-color: rgb(24, 23, 23);
+    border: 1px solid rgb(54, 54, 54);
+    position: relative;
+
+    select {
+        width: 200px;
+        height: 40px;
+        margin-top: 30px;
+        margin-left: 20px;
+        background-color: rgb(24, 23, 23);
+        color: azure;
+        border: 1px solid rgb(54, 54, 54);
+    } 
+
+    input {
+        width: 400px;
+        height: 40px;
+        margin-top: 30px;
+        margin-left: 20px;
+        background-color: rgb(24, 23, 23);
+        color: azure;
+        border: 1px solid rgb(54, 54, 54);
+    }
+
+     button {
+        position: absolute;
+        top: 50px;
+        left: 850px;
+        width: 150px;
+        height: 40px;
+        background-color: blueviolet;
+        color: azure;
+        border: none;
+        cursor: pointer;
+    } 
+
+    .sec1-user {
+        margin-top: 20px;
+        margin-left: 250px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+    .sec1-book {
+        margin-top: -67px;
+        margin-left: 550px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+    #selectUser{
+        margin-top: 8px;
+        margin-left: 250px;
+    }
+    #selectBook{
+        position: absolute;
+        top: 20px;
+        left: 530px;
+    }
+}
+.sec1-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-height: 400px;
+    overflow-y: auto;
+}
+.card{
+    text-align: center;
+    width: 150px;
+    height: 150px;
+    margin-top: 30px;
+    margin-left: 100px;
+    padding-top: 20px;
+    background-color: rgb(24, 23, 23);
+    border: 1px solid rgb(54, 54, 54);
+    .return{
+        width: 100px;
+        height: 30px;
+        background-color: blueviolet;
+        color: azure;
+        border: none;
+        cursor: pointer;
+        margin-top:10px;
+    }
+}

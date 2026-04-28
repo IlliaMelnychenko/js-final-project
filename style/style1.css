@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1400px;
+    display: flex;
+    margin: 0 auto;
+    ;
+}
+
+a {
+    color: azure;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+/* --------------------------header------------------- */
+.header-wrap {
+    background-color: black;
+    color: azure;
+    width: 1400px;
+    height: 100px;
+    display: flex;
+    position: relative;
+    border: 1px solid rgb(54, 54, 54);
+}
+
+.header-logo {
+    h1 {
+        margin-top: 30px;
+        margin-left: 50px;
+        margin-right: 100px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+    }
+}
+
+.header-links {
+    .header-li1 {
+        position: absolute;
+        top: 40px;
+        left: 400px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .header-li2 {
+        position: absolute;
+        top: 40px;
+        left: 600px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        a{
+            color: blueviolet;
+        }
+    }
+
+    .header-li3 {
+        position: absolute;
+        top: 40px;
+        left: 800px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    .header-li4 {
+        position: absolute;
+        top: 40px;
+        left: 1000px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+}
+
+/* ---------------------sec1-------------------------- */
+.sec1-wrap {
+    background-color: rgb(0, 0, 0);
+    width: 1400px;
+    height: 700px;
+    color: azure;
+    justify-content: center;
+    position: relative;
+}
+.sec1-text{
+    h1{
+        margin-top: 20px;
+        margin-left: 30px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+    h4{
+        margin-top: 10px;
+        margin-left: 30px;
+        color: gray;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+    }
+}
+.sec1-box{
+    background-color: rgb(24, 23, 23);
+    border:1px solid rgb(54, 54, 54);
+    width: 1000px;
+    height: 70px;
+    margin-top: 20px;
+    margin-left: 30px;
+    h3{
+        margin-left:20px;
+        margin-top:5px;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+    }
+    h4{
+        margin-top: -5px;
+        margin-left: 40px;
+        font-family: "Open Sans", sans-serif;
+        font-size: 32px;
+        font-weight: 500;
+        font-style: bold;
+
+    }
+}
+.sec1-in{
+    input{
+    width: 1000px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 30px;
+    padding: 20px;
+    background-color: rgb(24, 23, 23);
+    border: 1px solid rgb(54, 54, 54);
+    color: azure;
+}
+}
+.sec1-users{
+    h3{
+        color: gray;
+        font-family: "Open Sans", sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        font-style: bold;
+        margin-top: 20px;
+        margin-left: 30px;
+    }
+}
+
+#addName{
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 10px;
+    padding: 10px;
+    background-color: rgb(24, 23, 23);
+    border: 1px solid rgb(54, 54, 54);
+    color: azure;
+}
+#phoneNumber{
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 10px;
+    padding: 10px;
+    background-color: rgb(24, 23, 23);
+    border: 1px solid rgb(54, 54, 54);
+    color: azure;
+}
+#userEmail{
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 10px;
+    padding: 10px;
+    background-color: rgb(24, 23, 23);
+    border: 1px solid rgb(54, 54, 54);
+    color: azure;
+}
+#addUserButton{
+    margin-top: 20px;
+    margin-left: 30px;
+    padding: 10px 20px;
+    background-color: blueviolet;
+    border: 1px solid rgb(54, 54, 54);
+    color: azure;
+    cursor: pointer;
+}
+#userPhone{
+margin-top: 10px;
+}
+#userEmails{
+    margin-top: 10px;
+}
+#deleteUserButton{
+    margin-top: 10px;
+    padding:10px;
+    width: 100px;
+    background-color: red;
+    border: 1px solid rgb(54, 54, 54);
+    color: azure;
+    cursor: pointer;
+}
+#editUserButton{
+    margin-top: 10px;
+    padding: 10px;
+    width: 100px;
+    background-color: green;
+    border: 1px solid rgb(54, 54, 54);
+    color: azure;
+    cursor: pointer;
+}
+.user-item{
+    width: 250px;
+    height: 100px;
+    background-color: rgb(24, 23, 23);
+    border: 1px solid rgb(54, 54, 54);
+    margin-top: 40px;
+    margin-left: 30px;
+    justify-content: center;
+    text-align: center;
+    p{
+        margin-bottom: 5px;
+    }
+    .deleteUser{
+        width: 80px;
+        height: 30px;
+        background-color: red;
+        border: 1px solid rgb(54, 54, 54);
+        color: azure;
+        cursor: pointer;
+        margin-right: 10px;
+    }
+    .editUser{
+        width: 80px;
+        height: 30px;
+        background-color: green;
+        border: 1px solid rgb(54, 54, 54);
+        color: azure;
+        cursor: pointer;
+    }
+}
+#usersList{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-height: 350px;
+    overflow-y: auto;
+}
